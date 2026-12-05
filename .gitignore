@@ -1,0 +1,18 @@
+﻿# Virtual environments
+customer_segmentation_env/
+customer-segmentation/
+.venv/
+venv/
+env/
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs and large model binaries
+logs/
+*.log
+*.joblib
+*.pkl
+.env
